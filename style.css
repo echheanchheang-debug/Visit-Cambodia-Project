@@ -1,0 +1,650 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Roboto Condensed", sans-serif;
+}
+
+
+html{
+    scroll-behavior: smooth;
+}
+
+
+/* Navbar */
+
+.navBar {
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    width: 100%;
+    background-color: #fff;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    position: fixed;
+    top: 0;
+    left: 0;
+
+
+
+}
+
+.visitCambodia {
+    font-weight: bolder;
+    font-size: 16px;
+    letter-spacing: 2px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    gap: 20px;
+
+}
+
+.visitCambodia h1 {
+    margin-top: 5px;
+}
+
+.visitCambodia .logoImage {
+    height: 50px;
+}
+
+.menu {
+    display: flex;
+    gap: 50px;
+
+}
+
+.menu a {
+    text-decoration: none;
+    letter-spacing: 1px;
+    color: black;
+    transition: 0.3s ease-in-out;
+    padding: 3px 10px;
+    border-radius: 5px;
+}
+
+.menu a:hover {
+    background-color: #F3F4F6;
+
+
+}
+
+@media (max-width:800px) {
+    .visitCambodia {
+        display: none;
+    }
+
+    .navBar {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+
+
+    /* Center menu */
+    .navMenu {
+        width: 100%;
+    }
+
+    .menu {
+        justify-content: space-between;
+        gap: 5px;
+    }
+
+    .menu a {
+        font-size: 14px;
+        padding: 5px;
+    }
+}
+
+
+
+
+/* Home */
+
+#Home {
+    scroll-margin-top: 100px;
+}
+
+.homeContainer {
+    margin-top: 100px;
+}
+
+.homeimage {
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+    padding: 0 10px;
+
+
+
+
+}
+
+.homeimage img {
+    height: 450px;
+    box-shadow: rgba(17, 17, 26, 0.1) 0px 4px 16px, rgba(17, 17, 26, 0.1) 0px 8px 24px, rgba(17, 17, 26, 0.1) 0px 16px 56px;
+    /* border-radius: 10%; */
+    width: 100%;
+    /* object-fit: cover; */
+}
+
+.textContainer {
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    text-align: center;
+    margin-top: 30px;
+    line-height: 40px
+}
+
+.h1Home {
+    font-size: 40px;
+}
+
+.homeText {
+    color: gray;
+    letter-spacing: 1px;
+}
+
+.homeButton {
+    padding: 10px 150px;
+    border-radius: 10px;
+    border: none;
+    color: #fff;
+    background-color: black;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    font-size: 16px;
+    transition: 0.3s ease-in-out;
+}
+
+.homeButton:hover {
+    background-color: #334155;
+    color: white;
+}
+
+.homeButton:active {
+    transform: scale(0.95);
+
+}
+
+@media (max-width:1500px) {
+    .homeimage {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+/* @media (max-width:800px) {
+    .homeimage {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .mondolkiri{
+        width: 100%;
+    } 
+
+}
+*/
+
+
+@media (max-width:800px) {
+    .homeimage {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+}
+
+
+
+/* Destination */
+
+#destination {
+    scroll-margin-top: 75px;
+}
+
+
+.Destination {
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.textDestination {
+    font-size: 40px;
+    font-weight: bolder;
+}
+
+.mainContainer {
+    margin-top: 20px;
+}
+
+.siemreap {
+    margin-bottom: 10px;
+}
+
+.destinationBox {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 10px;
+}
+
+.imageDestination {
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    /* border-radius: 10px; */
+    overflow: hidden;
+    border: 1px solid #D1D5DB;
+
+
+}
+
+.infoImage {
+    padding: 10px;
+}
+
+.imageDestination img {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+
+}
+
+.infoImage .nameDistiation {
+    margin-top: -7px;
+}
+
+.infoImage .placeDistination {
+    color: gray;
+}
+
+.infoImage a {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+}
+
+@media (max-width : 1500px) {
+    .destinationBox {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (max-width : 1100px) {
+    .destinationBox {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width : 750px) {
+    .destinationBox {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width : 500px) {
+    .destinationBox {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+
+
+
+
+/* Best Time to visit */
+#bestTime {
+    scroll-margin-top: 75px;
+}
+
+.bestTimeTovisit {
+    margin-top: 20px;
+    padding: 20px;
+}
+
+
+.bestTimeContainer {
+    margin-top: 10px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 340px;
+    gap: 20px;
+}
+
+.bestTimeBox {
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    width: 100%;
+    height: 100%;
+}
+
+.bestTimeContainer .imageContianer {
+    height: 200px;
+    width: 100%;
+}
+
+.imageContianer img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* .bestTimeBox img {
+   
+} */
+
+.infoBesTime {
+    margin-top: 10px;
+    text-align: center;
+    line-height: 30px;
+    padding: 5px;
+}
+
+
+
+@media (max-width : 1500px) {
+    .bestTimeContainer {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width : 1000px) {
+    .bestTimeContainer {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width : 650px) {
+    .bestTimeContainer {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+
+/* Gallary */
+
+
+.galleryContainer {
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.gallryBox {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.gallryImage {
+    height: 100%;
+    width: 100%;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.gallryImage img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+#Gallery {
+    scroll-margin-top: 85px;
+}
+
+
+@media (max-width : 1500px) {
+    .gallryBox {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+    }
+}
+
+@media (max-width : 1100px) {
+    .gallryBox {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+    }
+}
+
+@media (max-width : 750px) {
+    .gallryBox {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width : 500px) {
+    .gallryBox {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+
+
+/* Contact */
+
+#Contact{
+    scroll-margin-top: 70px;
+}
+
+.contact {
+    margin-top: 73px;
+}
+
+.thankYouText h1 {
+    font-size: 40px;
+    font-weight: bolder;
+    margin-bottom: 20px;
+}
+
+.thankYouText {
+    background-color: #DDF2DF;
+    padding: 20px 71px;
+    text-align: center;
+    line-height: 30px;
+    font-size: 18px;
+
+}
+
+.contactImageContainer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+
+}
+
+.contactImageContainer .contactImage {
+    height: 220px;
+    width: 100%;
+}
+
+.contactImage img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+
+.contactDetail {
+    margin: 10px 0;
+}
+
+.contactDetail {
+    text-align: center;
+}
+
+
+.contactInfo {
+    height: 120px;
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.contactInfo .phone div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+    font-size: 18px;
+    line-height: 50px;
+}
+
+
+.emailName div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+    font-size: 18px;
+    line-height: 50px;
+}
+
+.serviceFooter {
+    background-color: #000;
+    color: #fff;
+    height: 10%;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navLink {
+    color: #fff;
+    text-decoration: none;
+}
+
+.navLink:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .serviceFooter {
+        height: auto;
+    }
+}
+
+/* Responsive Design */
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .contact {
+        margin-top: 70px;
+    }
+
+    .thankYouText {
+        padding: 20px 40px;
+    }
+
+    .thankYouText h1 {
+        font-size: 32px;
+    }
+
+    .contactImageContainer .contactImage {
+        height: 180px;
+    }
+
+    .contactInfo {
+        height: auto;
+        padding: 10px 20px;
+        gap: 20px;
+    }
+
+    .serviceFooter {
+        height: auto;
+    }
+}
+
+
+
+/* Mobile landscape / large phones */
+@media (max-width: 768px) {
+    .thankYouText {
+        padding: 20px 24px;
+        font-size: 16px;
+        line-height: 26px;
+    }
+
+    .thankYouText h1 {
+        font-size: 26px;
+    }
+
+    /* 3 images -> 1 column, stacked */
+    .contactImageContainer {
+        grid-template-columns: 1fr;
+    }
+
+    .contactImageContainer .contactImage {
+        height: 200px;
+    }
+
+    /* Phone/location and email/name stack vertically */
+    .contactInfo {
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        padding: 10px 20px 20px;
+    }
+
+    .contactInfo .phone div,
+    .emailName div {
+        justify-content: flex-start;
+        font-size: 16px;
+        line-height: 40px;
+    }
+
+    .serviceFooter {
+        padding: 20px;
+    }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+    .thankYouText {
+        padding: 16px;
+        font-size: 15px;
+        line-height: 24px;
+    }
+
+    .thankYouText h1 {
+        font-size: 22px;
+    }
+
+    .contactImageContainer .contactImage {
+        height: 160px;
+    }
+
+    .contactDetail h1 {
+        font-size: 24px;
+    }
+
+    .contactInfo .phone div,
+    .emailName div {
+        font-size: 14px;
+        word-break: break-word;
+    }
+
+    .serviceFooter {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+}
