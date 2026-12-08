@@ -208,7 +208,15 @@ html{
 
 #destination {
     scroll-margin-top: 75px;
+  
 }
+
+
+.exploreDestination{
+    text-decoration: none;
+    color: #fff;
+}
+
 
 
 .Destination {

@@ -1,0 +1,427 @@
+/* =========================================================
+   enhancements.css
+   Link this AFTER style.css so it can refine your styles.
+   ========================================================= */
+
+:root {
+    --ink: #111827;
+    --muted: #6b7280;
+    --line: #e5e7eb;
+    --soft: #f3f4f6;
+    --green: #1f6f43;
+    --green-soft: #ddf2df;
+    --radius: 12px;
+    --lift: 0 12px 28px rgba(17, 24, 39, 0.14);
+}
+
+body {
+    color: var(--ink);
+    background: #fff;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- Navbar ---------- */
+
+.navBar {
+    z-index: 50;
+    box-shadow: 0 1px 0 var(--line);
+}
+
+.menu a {
+    position: relative;
+    background: none;
+}
+
+/* underline grows from the left on hover / active section */
+.menu a::after {
+    content: "";
+    position: absolute;
+    left: 10px;
+    right: 10px;
+    bottom: -2px;
+    height: 2px;
+    background: var(--green);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
+
+.menu a:hover::after,
+.menu a.active::after {
+    transform: scaleX(1);
+}
+
+.menu a:hover {
+    background: none;
+}
+
+/* ---------- Home ---------- */
+
+.homeimage img {
+    border-radius: var(--radius);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.homeimage img:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--lift);
+}
+
+.homeButton {
+    cursor: pointer;
+    border-radius: 999px;
+    padding: 12px 120px;
+}
+
+.homeButton:hover {
+    background-color: var(--green);
+}
+
+@media (max-width: 600px) {
+    .homeButton {
+        padding: 12px 50px;
+    }
+}
+
+/* ---------- Section headings ---------- */
+
+.textDestination {
+    margin-bottom: 6px;
+    padding-bottom: 10px;
+    position: relative;
+}
+
+.textDestination::after {
+    content: "";
+    display: block;
+    width: 64px;
+    height: 4px;
+    margin-top: 10px;
+    border-radius: 4px;
+    background: var(--green);
+}
+
+.siemreap {
+    font-size: 24px;
+    margin: 28px 0 14px;
+    padding-left: 12px;
+    border-left: 4px solid var(--green);
+}
+
+/* ---------- Destination cards ---------- */
+
+.destinationBox {
+    gap: 18px;
+}
+
+.imageDestination {
+    border-radius: var(--radius);
+    border: 1px solid var(--line);
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.imageDestination:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--lift);
+}
+
+.imageDestination .image {
+    overflow: hidden;
+}
+
+.imageDestination img {
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.imageDestination:hover img {
+    transform: scale(1.08);
+}
+
+/* In your HTML the text sits in the same .image box as the photo, so the
+   zoomed photo would spill over the text. Keep the text layer on top. */
+.infoImage {
+    position: relative;
+    z-index: 1;
+    background: #fff;
+    padding: 14px;
+}
+
+.infoImage .nameDistiation {
+    margin-top: 0;
+    font-size: 18px;
+    line-height: 1.25;
+}
+
+.infoImage .placeDistination {
+    margin-top: 2px;
+    font-size: 15px;
+}
+
+/* Read more: a quiet pill that fills in on hover */
+.infoImage a.readMoreText {
+    margin-top: 12px;
+    padding: 6px 16px;
+    border: 1.5px solid var(--ink);
+    border-radius: 999px;
+    color: var(--ink);
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.infoImage a.readMoreText:hover,
+.infoImage a.readMoreText:focus-visible {
+    background: var(--green);
+    border-color: var(--green);
+    color: #fff;
+}
+
+/* ---------- Best time ---------- */
+
+/* style.css fixes each row at 340px, which cuts the text off; let rows grow */
+.bestTimeContainer {
+    grid-template-rows: none;
+    grid-auto-rows: auto;
+    align-items: stretch;
+}
+
+.bestTimeBox {
+    height: auto;
+    padding-bottom: 14px;
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid var(--line);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.bestTimeBox:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--lift);
+}
+
+.bestTimeBox img {
+    transition: transform 0.5s ease;
+}
+
+.bestTimeBox:hover img {
+    transform: scale(1.08);
+}
+
+.bestTimeContainer .imageContianer {
+    overflow: hidden;
+}
+
+.WhyTovisit {
+    display: inline-block;
+    margin: 2px 0 4px;
+    padding: 2px 14px;
+    border-radius: 999px;
+    background: var(--green-soft);
+    color: var(--green);
+    font-weight: 700;
+}
+
+/* ---------- Gallery ---------- */
+
+.gallryBox {
+    gap: 14px;
+}
+
+.gallryImage {
+    aspect-ratio: 1 / 1;
+    border-radius: var(--radius);
+    overflow: hidden;
+    cursor: zoom-in;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallryImage img {
+    display: block;
+    transition: transform 0.5s ease, filter 0.3s ease;
+}
+
+.gallryImage:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--lift);
+}
+
+.gallryImage:hover img {
+    transform: scale(1.1);
+    filter: brightness(0.9);
+}
+
+/* ---------- Contact ---------- */
+
+.contactImage {
+    overflow: hidden;
+}
+
+.contactImage img {
+    transition: transform 0.5s ease;
+}
+
+.contactImage:hover img {
+    transform: scale(1.06);
+}
+
+.navLink {
+    transition: opacity 0.2s ease;
+}
+
+.navLink:hover {
+    opacity: 0.8;
+}
+
+/* ---------- Modal (Read more) + lightbox ---------- */
+
+body.modal-open {
+    overflow: hidden;
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(17, 24, 39, 0.65);
+    backdrop-filter: blur(3px);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+.modal.open {
+    opacity: 1;
+    visibility: visible;
+}
+
+.modalCard {
+    position: relative;
+    width: 100%;
+    max-width: 640px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    transform: translateY(16px) scale(0.98);
+    transition: transform 0.25s ease;
+}
+
+.modal.open .modalCard {
+    transform: none;
+}
+
+.modalCard img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.modalBody {
+    padding: 22px 26px 28px;
+}
+
+.modalBody h2 {
+    font-size: 28px;
+    line-height: 1.2;
+}
+
+.modalPlace {
+    margin: 4px 0 14px;
+    color: var(--muted);
+}
+
+.modalDesc {
+    font-size: 17px;
+    line-height: 1.65;
+    max-width: 62ch;
+}
+
+.modalTip {
+    margin-top: 16px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    background: var(--green-soft);
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.modalClose {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.92);
+    color: var(--ink);
+    font-size: 22px;
+    line-height: 1;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.modalClose:hover {
+    transform: rotate(90deg);
+    background: #fff;
+}
+
+/* Gallery lightbox = same modal, image only */
+.modal.lightbox .modalCard {
+    max-width: 960px;
+    background: transparent;
+    box-shadow: none;
+}
+
+.modal.lightbox .modalCard img {
+    height: auto;
+    max-height: 85vh;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+.modal.lightbox .modalBody {
+    display: none;
+}
+
+@media (max-width: 500px) {
+    .modalCard img {
+        height: 210px;
+    }
+
+    .modalBody {
+        padding: 18px 18px 22px;
+    }
+
+    .modalBody h2 {
+        font-size: 23px;
+    }
+}
+
+/* Keyboard focus + reduced motion */
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--green);
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
